@@ -1,0 +1,31 @@
+{
+  "name": "pypi-web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "tsc && vp build",
+    "preview": "vp preview"
+  },
+  "dependencies": {
+    "@preact/preset-vite": "^2.10.4",
+    "highlight.js": "^11.11.1",
+    "marked": "^17.0.4",
+    "preact": "^10.29.0",
+    "preact-router": "^4.1.2",
+    "sql.js": "^1.14.1"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "npm:@voidzero-dev/vite-plus-core@latest",
+    "vite-plus": "latest"
+  },
+  "packageManager": "pnpm@10.32.1",
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:@voidzero-dev/vite-plus-core@latest",
+      "vitest": "npm:@voidzero-dev/vite-plus-test@latest"
+    }
+  }
+}
